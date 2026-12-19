@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffd84d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Energizer">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+
+<title>Energizer Beyond Borders</title>
+<meta name="claude:search" content="A phone-friendly catalogue of 37 group energizers and team-building games, in Italian and English. Filter by time, group size, indoor or outdoor, materials, and whether players get eliminated; tap a card for materials, setup, rules and a video link. Like a pocket game deck for youth workers and facilitators.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15161a,#f2f3f5);--mute:light-dark(#5b5f66,#a7adb6);--line:light-dark(#e4e6ea,#2a2e34);--card:light-dark(#ffffff,#1b1e23);--soft:light-dark(#f4f5f7,#20242a);--sun:#ffd84d;--sky:#25c1ea;--leaf:#7ed957;--red:#ff4554;--e:light-dark(#0a8fb8,#5fd3f3);--g:light-dark(#8a6a00,#ffd84d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"League Spartan",Figtree,sans-serif;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding-inline:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sun);color:#15161a;padding:calc(18px + env(safe-area-inset-top,0px)) 0 14px}
+.top{display:flex;align-items:center;gap:12px}
+header h1{font-size:clamp(34px,8vw,48px);font-weight:800;flex:1}
+header p{margin:4px 0 0;font-size:14px;font-weight:600}
+.lang{display:flex;background:#15161a;border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:#fff;font-weight:700;font-size:14px;min-width:44px;height:38px;border-radius:999px}
+.lang button[aria-pressed=true]{background:var(--sun);color:#15161a}
+.search{margin-top:14px;position:relative}
+.search input{width:100%;height:50px;border:2px solid #15161a;border-radius:14px;padding:0 44px 0 14px;background:#fff;color:#15161a;font-size:17px}
+.search button{position:absolute;right:4px;top:4px;width:42px;height:42px;border:0;background:none;color:#15161a;font-size:22px;display:none}
+</style>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <h1>Energizer</h1>
+   <div class="lang" role="group" aria-label="Lingua / Language">
+    <button id="l-it" aria-pressed="true">IT</button><button id="l-en" aria-pressed="false">EN</button>
+   </div>
+  </div>
+  <p id="sub">37 giochi di Beyond Borders e Geo Vibe Lab</p>
+  <div class="search"><input id="q" type="search" placeholder="Cerca un gioco o un materiale" autocomplete="off"><button id="qx" aria-label="Cancella">×</button></div>
+ </div>
+</header>
+
+<style>
+.filters{background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.row{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px!important}
+.up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;height:48px;padding:0 18px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25);display:none}
+.up.show{display:block}
+.row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.row::-webkit-scrollbar{display:none}
+.row+.row{margin-top:8px}
+.chip{flex:none;height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--soft);font-size:15px;font-weight:600;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lab{flex:none;align-self:center;font-size:13px;font-weight:700;color:var(--mute)}
+.people{flex:none;display:flex;align-items:center;gap:2px;border:1.5px solid var(--line);border-radius:999px;background:var(--soft);height:40px;padding:0 4px}
+.people button{border:0;background:none;width:34px;height:34px;border-radius:50%;font-size:20px;font-weight:700}
+.people span{min-width:96px;text-align:center;font-size:15px;font-weight:600}
+.people.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{display:flex;align-items:center;gap:10px;margin:14px 0 6px}
+.bar b{flex:1;font-size:15px}
+.bar button{height:44px;border:0;border-radius:12px;padding:0 14px;font-weight:700}
+#rand{background:var(--red);color:#fff}
+#reset{background:none;text-decoration:underline;color:var(--mute);padding:0 6px}
+</style>
+<div class="filters">
+ <div class="wrap">
+  <div class="row" id="r1">
+   <div class="people" id="ppl"><button id="pm" aria-label="meno">−</button><span id="pn">tutti</span><button id="pp" aria-label="più">+</button></div>
+   <button class="chip" data-f="time" data-v="5">≤ 5 min</button>
+   <button class="chip" data-f="time" data-v="10">≤ 10 min</button>
+   <button class="chip" data-f="time" data-v="15">≤ 15 min</button>
+  </div>
+  <div class="row" id="r2">
+   <button class="chip" data-f="space" data-v="in" id="c-in">Al chiuso</button>
+   <button class="chip" data-f="space" data-v="out" id="c-out">All'aperto</button>
+   <button class="chip" data-f="nomat" id="c-nomat">Senza materiali</button>
+   <button class="chip" data-f="all" id="c-all">Nessuno eliminato</button>
+   <button class="chip" data-f="type" data-v="E" id="c-E">Energizer</button>
+   <button class="chip" data-f="type" data-v="G" id="c-G">Group building</button>
+  </div>
+ </div>
+</div>
+
+<style>
+main{padding-bottom:40px}
+#list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.g{background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
+.g[open]{border-color:var(--ink)}
+.g summary{list-style:none;cursor:pointer;padding:14px 14px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}
+.g summary::-webkit-details-marker{display:none}
+.g h2{font-size:22px;font-weight:800}
+.alt{grid-column:1;font-size:14px;color:var(--mute)}
+.min{grid-row:1/3;grid-column:2;align-self:start;text-align:center;border-radius:12px;padding:6px 8px 4px;min-width:54px;font-family:"League Spartan",sans-serif;font-weight:800;line-height:1}
+.min b{display:block;font-size:24px}.min small{font-size:12px;font-weight:600}
+.E .min{background:color-mix(in srgb,var(--sky) 24%,transparent);color:var(--e)}
+.G .min{background:color-mix(in srgb,var(--sun) 40%,transparent);color:var(--g)}
+.facts{grid-column:1/3;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.f{display:inline-flex;align-items:center;gap:5px;font-size:13.5px;font-weight:600;background:var(--soft);border-radius:8px;padding:4px 8px}
+.f svg{width:15px;height:15px;flex:none}
+.f.elim{background:color-mix(in srgb,var(--red) 16%,transparent);color:light-dark(#b3001b,#ff8a95)}
+.f.turns{background:color-mix(in srgb,var(--leaf) 26%,transparent)}
+.f.wet{background:color-mix(in srgb,var(--sky) 22%,transparent)}
+.body{padding:2px 14px 16px;border-top:1px dashed var(--line)}
+.body h3{font-size:17px;font-weight:800;margin:14px 0 6px}
+.body ul,.body ol{margin:0;padding-left:22px}
+.body li{margin:4px 0}
+.body ol li::marker{font-weight:800}
+.mat li::marker{color:var(--red)}
+.meta{font-size:14px;color:var(--mute);margin-top:12px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.acts a,.acts button{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 16px;border-radius:12px;font-weight:700;text-decoration:none;border:0}
+.vid{background:var(--ink);color:var(--bg)}
+.share{background:var(--soft);color:var(--ink)}
+.empty{text-align:center;padding:40px 10px;color:var(--mute)}
+footer{font-size:13px;color:var(--mute);padding:10px 0 30px}
+</style>
+<main class="wrap">
+ <div class="bar"><b id="count"></b><button id="reset">Azzera</button><button id="rand">Pesca a caso</button></div>
+ <ul id="list"></ul>
+ <p class="empty" id="empty" hidden>Nessun gioco con questi filtri.</p>
+</main>
+<button class="up" id="up">↑ Filtri</button>
+<footer class="wrap" id="foot">Prep = difficoltà di preparazione. Persone = numero minimo consigliato.</footer>
+
+<script src="data.js"></script>
+<script>
+{
+const G=window.ENERGIZER_DATA;
+const T={
+ it:{sub:"37 giochi di Beyond Borders e Geo Vibe Lab",q:"Cerca un gioco o un materiale",time:"Tempo",ppl:"Siamo",all_ppl:"Quanti siete?",n:n=>"Siamo "+n,up:"↑ Filtri",
+  in:"Al chiuso",out:"All'aperto",both:"Chiuso o aperto",nomat:"Senza materiali",allp:"Nessuno eliminato",
+  count:n=>n===1?"1 gioco":n+" giochi",reset:"Azzera",rand:"Pesca a caso",empty:"Nessun gioco con questi filtri.",
+  play:{all:"Tutti giocano",elim:"A eliminazione",turns:"A turni"},wet:"Ci si bagna",messy:"Si sporca",
+  mat:"Materiali",none:"Niente, solo spazio",setup:"Preparazione",how:"Come si gioca",video:"Guarda il video",ref:"Descrizione online",
+  prep:["","Prep facile","Prep media","Prep impegnativa"],type:{E:"Energizer",G:"Group building"},page:p=>"Pagina "+p+" del PDF originale",
+  copy:"Copia link",copied:"Link copiato",foot:"Prep = difficoltà di preparazione. Persone = numero minimo consigliato.",pairs:"coppie",turn:"per turno"},
+ en:{sub:"37 games by Beyond Borders and Geo Vibe Lab",q:"Search a game or a material",time:"Time",ppl:"We are",all_ppl:"How many?",n:n=>"We are "+n,up:"↑ Filters",
+  in:"Indoor",out:"Outdoor",both:"Indoor or outdoor",nomat:"No materials",allp:"No elimination",
+  count:n=>n===1?"1 game":n+" games",reset:"Reset",rand:"Random pick",empty:"No game matches these filters.",
+  play:{all:"Everyone plays",elim:"Elimination",turns:"Takes turns"},wet:"Gets wet",messy:"Gets messy",
+  mat:"Materials",none:"Nothing, just space",setup:"Setup",how:"How to play",video:"Watch the video",ref:"Description online",
+  prep:["","Easy prep","Medium prep","Hard prep"],type:{E:"Energizer",G:"Group building"},page:p=>"Page "+p+" of the original PDF",
+  copy:"Copy link",copied:"Link copied",foot:"Prep = how much preparation it needs. People = recommended minimum.",pairs:"pairs",turn:"per round"}
+};
+const ic={
+ clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ ppl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c3 .2 5 2.4 5 5.8"/></svg>',
+ in:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 11l9-7 9 7v9H3z"/></svg>',
+ out:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="9" r="4"/><path d="M12 1.5v2M12 14.5v2M4.5 9h-2M21.5 9h-2M3 21h18"/></svg>',
+ both:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 12l6-5 6 5v8H2z"/><circle cx="18.5" cy="6.5" r="3"/></svg>',
+ drop:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5S5 10.5 5 15a7 7 0 0014 0c0-4.5-7-12.5-7-12.5z"/></svg>',
+ star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4-4.9-4.4 6.5-.7z"/></svg>',
+ x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+ loop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12a8 8 0 0114-5l2 2M20 12a8 8 0 01-14 5l-2-2M20 4v5h-5M4 20v-5h5"/></svg>',
+ ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9"/></svg>',
+ play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>'
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pmin=g=>parseInt(g.people,10)||2;
+const store={get(k,d){try{const v=localStorage.getItem("en-"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("en-"+k,JSON.stringify(v))}catch(e){}}};
+let L=store.get("lang","it"),F=Object.assign({time:0,space:"",nomat:false,all:false,type:"",ppl:0},store.get("f",{}));
+const $=id=>document.getElementById(id),list=$("list");
+
+function peopleLabel(g,t){
+ if(g.fmt==="pairs")return "2+ ("+t.pairs+")";
+ if(g.id==="shake-it-out")return "2-4 "+t.turn;
+ return g.people;
+}
+function card(g){
+ const t=T[L],it=L==="it",title=it?g.it:g.name,alt=it&&g.it!==g.name?g.name:"";
+ const mat=it?g.mat_it:g.mat_en,setup=it?g.setup_it:g.setup_en,how=it?g.play_it:g.play_en;
+ const facts=[
+  `<span class="f">${ic.ppl}${esc(peopleLabel(g,t))}</span>`,
+  `<span class="f">${ic[g.space]}${t[g.space]}</span>`,
+  `<span class="f ${g.play}">${g.play==="elim"?ic.x:g.play==="turns"?ic.loop:ic.ok}${t.play[g.play]}</span>`,
+  g.wet?`<span class="f wet">${ic.drop}${t.wet}</span>`:"",
+  g.messy?`<span class="f">${ic.drop}${t.messy}</span>`:"",
+  `<span class="f">${ic.star.repeat(g.stars)} ${t.prep[g.stars]}</span>`
+ ].join("");
+ const host=g.video?new URL(g.video).hostname.replace("www.","").split(".")[0]:"";
+ return `<li><details class="g ${g.type}" id="${g.id}"><summary>
+  <h2>${esc(title)}</h2><span class="min"><b>${g.min}</b><small>min</small></span>
+  <span class="alt">${alt?esc(alt)+" · ":""}${t.type[g.type]}</span>
+  <span class="facts">${facts}</span></summary>
+  <div class="body">
+   <h3>${t.mat}</h3>${mat.length?`<ul class="mat">${mat.map(m=>`<li>${esc(m)}</li>`).join("")}</ul>`:`<p style="margin:0">${t.none}</p>`}
+   <h3>${t.setup}</h3><ol>${setup.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+   <h3>${t.how}</h3><ol>${how.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+   <div class="acts">
+    ${g.video?`<a class="vid" href="${esc(g.video)}" target="_blank" rel="noopener">${ic.play}${t.video} <span style="font-weight:400;opacity:.75">${host}</span></a>`:""}
+    ${g.ref?`<a class="vid" href="${esc(g.ref)}" target="_blank" rel="noopener">${t.ref}</a>`:""}
+    <button class="share" data-id="${g.id}">${t.copy}</button>
+   </div>
+   <p class="meta">${t.page(g.page)}</p>
+  </div></details></li>`;
+}
+function match(g){
+ const q=$("q").value.trim().toLowerCase();
+ if(q){const hay=[g.name,g.it,...g.mat_it,...g.mat_en].join(" ").toLowerCase();if(!hay.includes(q))return false}
+ if(F.time&&g.min>F.time)return false;
+ if(F.space&&g.space!==F.space&&g.space!=="both")return false;
+ if(F.nomat&&g.mat_en.length)return false;
+ if(F.all&&g.play==="elim")return false;
+ if(F.type&&g.type!==F.type)return false;
+ if(F.ppl&&pmin(g)>F.ppl)return false;
+ return true;
+}
+let shown=[];
+function render(){
+ const open=[...list.querySelectorAll("details[open]")].map(d=>d.id);
+ shown=G.filter(match);
+ list.innerHTML=shown.map(card).join("");
+ open.forEach(id=>{const d=document.getElementById(id);if(d)d.open=true});
+ $("count").textContent=T[L].count(shown.length);
+ $("empty").hidden=shown.length>0;
+ document.querySelectorAll(".chip").forEach(c=>{const f=c.dataset.f,v=c.dataset.v;c.setAttribute("aria-pressed",String(v?String(F[f])===v:!!F[f]))});
+ $("pn").textContent=F.ppl?T[L].n(F.ppl):T[L].all_ppl;
+ $("ppl").classList.toggle("on",!!F.ppl);
+ $("qx").style.display=$("q").value?"block":"none";
+ store.set("f",F);
+}
+function lang(l){
+ L=l;store.set("lang",l);document.documentElement.lang=l;
+ const t=T[l];
+ $("l-it").setAttribute("aria-pressed",String(l==="it"));$("l-en").setAttribute("aria-pressed",String(l==="en"));
+ $("sub").textContent=t.sub;$("q").placeholder=t.q;$("up").textContent=t.up;
+ ["in","out","nomat"].forEach(k=>$("c-"+k).textContent=t[k]);$("c-all").textContent=t.allp;
+ $("reset").textContent=t.reset;$("rand").textContent=t.rand;$("empty").textContent=t.empty;$("foot").textContent=t.foot;
+ render();
+}
+document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{
+ const f=c.dataset.f,v=c.dataset.v;
+ if(v){const val=f==="time"?+v:v;F[f]=F[f]===val?(f==="time"?0:""):val}else F[f]=!F[f];
+ render();
+}));
+const steps=[0,4,6,8,10,12,15,20,25,30,40];
+$("pp").addEventListener("click",()=>{const i=steps.indexOf(F.ppl);F.ppl=steps[Math.min(steps.length-1,(i<0?0:i)+1)];render()});
+$("pm").addEventListener("click",()=>{const i=steps.indexOf(F.ppl);F.ppl=steps[Math.max(0,(i<0?0:i)-1)];render()});
+$("q").addEventListener("input",render);
+$("qx").addEventListener("click",()=>{$("q").value="";render();$("q").focus()});
+$("reset").addEventListener("click",()=>{F={time:0,space:"",nomat:false,all:false,type:"",ppl:0};$("q").value="";render()});
+$("rand").addEventListener("click",()=>{
+ if(!shown.length)return;
+ const g=shown[Math.floor(Math.random()*shown.length)];
+ list.querySelectorAll("details[open]").forEach(d=>d.open=false);
+ const d=document.getElementById(g.id);d.open=true;d.scrollIntoView({block:"start",behavior:"smooth"});
+});
+$("l-it").addEventListener("click",()=>lang("it"));$("l-en").addEventListener("click",()=>lang("en"));
+list.addEventListener("click",e=>{
+ const b=e.target.closest(".share");if(!b)return;
+ const url=location.href.split("#")[0]+"#"+b.dataset.id;
+ navigator.clipboard?.writeText(url).then(()=>{b.textContent=T[L].copied},()=>{b.textContent=url});
+});
+list.addEventListener("toggle",e=>{const d=e.target;if(d.open&&location.hash!=="#"+d.id)history.replaceState(null,"","#"+d.id)},true);
+function fromHash(){const id=location.hash.slice(1);if(!id)return;const g=G.find(x=>x.id===id);if(!g)return;
+ if(!shown.includes(g)){F={time:0,space:"",nomat:false,all:false,type:"",ppl:0};$("q").value="";render()}
+ const d=document.getElementById(id);if(d){d.open=true;d.scrollIntoView({block:"start"})}}
+addEventListener("hashchange",fromHash);
+const fl=document.querySelector(".filters");
+addEventListener("scroll",()=>$("up").classList.toggle("show",fl.getBoundingClientRect().bottom<0),{passive:true});
+$("up").addEventListener("click",()=>fl.scrollIntoView({behavior:"smooth"}));
+addEventListener("claude:export",e=>e.detail.setRows("#list",G.map(g=>({Game:g.name,Italiano:g.it,Type:g.type==="E"?"Energizer":"Group building",Minutes:g.min,People:g.people,Space:g.space,Play:g.play,Materials:g.mat_en.join("; "),Setup:g.setup_en.join(" "),Rules:g.play_en.join(" "),Video:g.video||""}))));
+lang(L);fromHash();
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+</script>
+</body>
+</html>
