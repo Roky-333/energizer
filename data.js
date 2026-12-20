@@ -1588,4 +1588,742 @@ window.ENERGIZER_DATA=[
 "play": "elim",
 "ref": null
 }
+,
+{
+"id": "island-tag",
+"page": null,
+"name": "Island Tag",
+"it": "Isole",
+"type": "E",
+"min": 10,
+"stars": 1,
+"people": "10+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [],
+"mat_it": [],
+"setup_en": [
+"Pick one chaser and one runner.",
+"Everyone else lies on the floor in small groups of 2 or 3, side by side: these are the islands."
+],
+"setup_it": [
+"Si scelgono un inseguitore e un fuggitivo.",
+"Tutti gli altri si sdraiano a terra in piccoli gruppi di 2 o 3, uno accanto all'altro: sono le isole."
+],
+"play_en": [
+"The chaser tries to touch the runner. If they do, the roles swap.",
+"To be safe, the runner lies down next to an island, at one end.",
+"The person at the other end of that island jumps up and becomes the new chaser.",
+"The old chaser now has to run away.",
+"With more than 25 people, play with two chasers and two runners."
+],
+"play_it": [
+"L'inseguitore cerca di toccare il fuggitivo. Se ci riesce, si scambiano i ruoli.",
+"Per salvarsi, il fuggitivo si sdraia accanto a un'isola, a un'estremità.",
+"Chi sta all'altra estremità dell'isola si alza e diventa il nuovo inseguitore.",
+"Il vecchio inseguitore ora deve scappare.",
+"Con più di 25 persone si gioca con due inseguitori e due fuggitivi."
+],
+"video": "https://www.instagram.com/reel/DCWMvoSNXRb/",
+"play": "all",
+"ref": null
+},
+{
+"id": "back-drawing",
+"page": null,
+"name": "Back Drawing",
+"it": "Disegno sulla schiena",
+"type": "G",
+"min": 15,
+"stars": 1,
+"people": "6+",
+"fmt": "teams",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"Paper and a pen for each team",
+"Simple drawings to copy (a house, a sun, a fish...)"
+],
+"mat_it": [
+"Un foglio e una penna per squadra",
+"Disegni semplici da copiare (una casa, un sole, un pesce...)"
+],
+"setup_en": [
+"Split the group into teams of 6 to 8.",
+"Each team stands in a line, everyone facing the back of the person in front.",
+"The first person in each line gets the paper and the pen."
+],
+"setup_it": [
+"Si divide il gruppo in squadre da 6 a 8.",
+"Ogni squadra si mette in fila, ognuno guarda la schiena di chi ha davanti.",
+"Il primo di ogni fila riceve il foglio e la penna."
+],
+"play_en": [
+"Show a drawing only to the last person in each line.",
+"With one finger, they draw it slowly on the back of the person in front.",
+"Each person passes the drawing forward in the same way, without talking.",
+"The first person draws on the paper what they felt.",
+"Compare it with the original: the most similar drawing wins. Then change order in the line."
+],
+"play_it": [
+"Si mostra un disegno solo all'ultimo di ogni fila.",
+"Con un dito, lo disegna piano sulla schiena di chi ha davanti.",
+"Ognuno passa il disegno in avanti allo stesso modo, senza parlare.",
+"Il primo disegna sul foglio quello che ha sentito.",
+"Si confronta con l'originale: vince il disegno più simile. Poi si cambia ordine nella fila."
+],
+"video": "https://www.instagram.com/reel/DPL6Fh9jN0c/",
+"play": "all",
+"ref": null
+},
+{
+"id": "shrinking-islands",
+"page": null,
+"name": "Shrinking Islands",
+"it": "Isole che si restringono",
+"type": "G",
+"min": 10,
+"stars": 2,
+"people": "15+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"Ropes, hula hoops or tape to mark the islands",
+"Music (optional)"
+],
+"mat_it": [
+"Corde, hula hoop o nastro per segnare le isole",
+"Musica (se c'è)"
+],
+"setup_en": [
+"Mark several islands on the floor with ropes, hoops or tape.",
+"At the start there must be room for everyone."
+],
+"setup_it": [
+"Si segnano a terra alcune isole con corde, hula hoop o nastro.",
+"All'inizio ci deve essere posto per tutti."
+],
+"play_en": [
+"Everyone walks around the islands, with music if you have it.",
+"When the facilitator shouts \"Islands!\" or stops the music, everyone gets onto an island.",
+"Then take one island away or make one smaller.",
+"Nobody is out: the group must help each other so that everyone fits.",
+"No lifting people. Stop when the group can no longer fit safely."
+],
+"play_it": [
+"Tutti camminano intorno alle isole, con la musica se c'è.",
+"Quando il facilitatore grida \"Isole!\" o ferma la musica, tutti salgono su un'isola.",
+"Poi si toglie un'isola o se ne rimpicciolisce una.",
+"Nessuno esce: il gruppo si aiuta perché tutti trovino posto.",
+"Non si solleva nessuno. Ci si ferma quando il gruppo non ci sta più in sicurezza."
+],
+"video": "https://www.instagram.com/reel/DRv7Sl8jbF_/",
+"play": "all",
+"ref": null
+},
+{
+"id": "farthest-bottle",
+"page": null,
+"name": "Farthest Bottle",
+"it": "La bottiglia più lontana",
+"type": "G",
+"min": 15,
+"stars": 1,
+"people": "6+",
+"fmt": "teams",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"One plastic bottle per team",
+"Tape or a rope for the start line"
+],
+"mat_it": [
+"Una bottiglia di plastica per squadra",
+"Nastro o una corda per la linea di partenza"
+],
+"setup_en": [
+"Mark a start line on the floor.",
+"Split the group into teams of 6 to 8, behind the line.",
+"Each team gets a bottle."
+],
+"setup_it": [
+"Si segna una linea di partenza a terra.",
+"Si divide il gruppo in squadre da 6 a 8, dietro la linea.",
+"Ogni squadra riceve una bottiglia."
+],
+"play_en": [
+"Goal: place the bottle as far from the line as possible, all together.",
+"One person must always keep a foot behind the line.",
+"The team holds hands and stretches out like a human chain.",
+"If the chain breaks, the bottle goes back to the line.",
+"The bottle farthest away wins. Then try to beat your record."
+],
+"play_it": [
+"Obiettivo: mettere la bottiglia il più lontano possibile dalla linea, tutti insieme.",
+"Una persona deve sempre tenere un piede dietro la linea.",
+"La squadra si tiene per mano e si allunga come una catena umana.",
+"Se la catena si rompe, la bottiglia torna alla linea.",
+"Vince la bottiglia più lontana. Poi si prova a battere il record."
+],
+"video": "https://www.instagram.com/reel/DP2H3GkDnHX/",
+"play": "all",
+"ref": null
+},
+{
+"id": "paper-plate-chairs",
+"page": null,
+"name": "Paper Plate Musical Chairs",
+"it": "Sedie musicali con i piatti",
+"type": "E",
+"min": 10,
+"stars": 1,
+"people": "10+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"Paper plates (one fewer than the players)",
+"Music"
+],
+"mat_it": [
+"Piatti di carta (uno in meno dei giocatori)",
+"Musica"
+],
+"setup_en": [
+"Spread the plates on the floor, one fewer than the players."
+],
+"setup_it": [
+"Si spargono i piatti a terra, uno in meno dei giocatori."
+],
+"play_en": [
+"Everyone walks around while the music plays.",
+"When the music stops, everyone puts one foot on a plate. One person per plate.",
+"Whoever is left without a plate is out.",
+"Take one plate away each round.",
+"The last person on a plate wins."
+],
+"play_it": [
+"Tutti camminano mentre suona la musica.",
+"Quando la musica si ferma, tutti mettono un piede su un piatto. Una persona per piatto.",
+"Chi resta senza piatto è eliminato.",
+"A ogni giro si toglie un piatto.",
+"Vince l'ultimo rimasto su un piatto."
+],
+"video": "https://www.instagram.com/reel/DQWwGzdDVAP/",
+"play": "elim",
+"ref": null
+},
+{
+"id": "find-my-word",
+"page": null,
+"name": "Find My Word",
+"it": "Trova chi ha la mia stessa parola",
+"type": "E",
+"min": 10,
+"stars": 1,
+"people": "15+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"Slips of paper with words, each word written twice"
+],
+"mat_it": [
+"Bigliettini con le parole, ogni parola scritta due volte"
+],
+"setup_en": [
+"Write each word on two slips (cat and cat, sun and sun...). With an odd number of players, write one word three times.",
+"Mix the slips and give one to each person. Nobody shows it."
+],
+"setup_it": [
+"Si scrive ogni parola su due bigliettini (gatto e gatto, sole e sole...). Se i giocatori sono dispari, una parola si scrive tre volte.",
+"Si mescolano i bigliettini e se ne dà uno a testa. Nessuno lo mostra."
+],
+"play_en": [
+"On \"go\", everyone walks among the others.",
+"Find the person with your same word. You can only mime it: no talking and no showing the slip.",
+"When you find your partner, sit down together.",
+"When everyone is sitting, each pair shows its word."
+],
+"play_it": [
+"Al via, tutti camminano tra gli altri.",
+"Bisogna trovare chi ha la stessa parola. Si può solo mimarla: niente voce e niente bigliettino in vista.",
+"Quando si trova il compagno, ci si siede insieme.",
+"Quando tutti sono seduti, ogni coppia mostra la sua parola."
+],
+"video": "https://www.instagram.com/reel/DF_PHO8RBaF/",
+"play": "all",
+"ref": null
+},
+{
+"id": "rhythm-count",
+"page": null,
+"name": "Rhythm Count",
+"it": "Conteggio ritmico",
+"type": "E",
+"min": 10,
+"stars": 1,
+"people": "10+",
+"fmt": "circle",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [],
+"mat_it": [],
+"setup_en": [
+"Everyone stands in a circle.",
+"Agree on a simple beat: two slaps on the thighs, then one clap."
+],
+"setup_it": [
+"Tutti in cerchio.",
+"Si sceglie un ritmo semplice: due colpi sulle cosce, poi un battito di mani."
+],
+"play_en": [
+"Everyone keeps the beat together.",
+"On each clap, one person says the next number, going round the circle: 1, 2, 3...",
+"Goal: complete the whole circle without mistakes.",
+"If someone misses the beat or the number, start again from 1. Nobody is out.",
+"After each full round, play the beat a little faster."
+],
+"play_it": [
+"Tutti tengono il ritmo insieme.",
+"A ogni battito di mani, una persona dice il numero dopo, seguendo il cerchio: 1, 2, 3...",
+"Obiettivo: fare il giro completo del cerchio senza errori.",
+"Se qualcuno perde il ritmo o il numero, si riparte da 1. Nessuno esce.",
+"A ogni giro completo, il ritmo diventa un po' più veloce."
+],
+"video": "https://www.instagram.com/reel/DPuhXocDw3g/",
+"play": "all",
+"ref": null
+},
+{
+"id": "ball-between-bodies",
+"page": null,
+"name": "Ball Between Bodies",
+"it": "Palla tenuta tra i corpi",
+"type": "G",
+"min": 10,
+"stars": 1,
+"people": "10+",
+"fmt": "teams",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"One ball per team (a soft ball or a balloon)"
+],
+"mat_it": [
+"Una palla per squadra (morbida, o un palloncino)"
+],
+"setup_en": [
+"Split the group into teams of 6 to 10.",
+"Each team stands in a line, close together.",
+"Give the ball to the first person in each line."
+],
+"setup_it": [
+"Si divide il gruppo in squadre da 6 a 10.",
+"Ogni squadra si mette in fila, vicini.",
+"Il primo di ogni fila riceve la palla."
+],
+"play_en": [
+"The ball must travel from the first to the last person without hands.",
+"It always stays held between two bodies: back, belly, shoulders or hips. Never the face.",
+"If the ball falls, it goes back to the start.",
+"The first team to get the ball to the end wins."
+],
+"play_it": [
+"La palla deve passare dal primo all'ultimo senza usare le mani.",
+"Resta sempre stretta tra due corpi: schiena, pancia, spalle o fianchi. Mai il viso.",
+"Se la palla cade, torna all'inizio.",
+"Vince la prima squadra che porta la palla in fondo."
+],
+"video": "https://www.instagram.com/reel/DI-R7oYNYxe/",
+"play": "all",
+"ref": null
+},
+{
+"id": "blind-snake",
+"page": null,
+"name": "Blind Snake",
+"it": "Serpente cieco",
+"type": "G",
+"min": 10,
+"stars": 2,
+"people": "10+",
+"fmt": "teams",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"Blindfolds or scarves (one per player, minus one per snake)"
+],
+"mat_it": [
+"Bende o sciarpe (una a testa, meno una per serpente)"
+],
+"setup_en": [
+"Split the group into snakes of 5 to 8 people.",
+"Each snake stands in a line, hands on the shoulders of the person in front.",
+"Everyone is blindfolded except the last person: the tail, who guides.",
+"Each snake agrees on signals, for example a tap on the right shoulder = turn right, both shoulders = stop."
+],
+"setup_it": [
+"Si divide il gruppo in serpenti da 5 a 8 persone.",
+"Ogni serpente si mette in fila, mani sulle spalle di chi ha davanti.",
+"Tutti sono bendati tranne l'ultimo: la coda, che guida.",
+"Ogni serpente si accorda sui segnali, per esempio un tocco sulla spalla destra = gira a destra, tutte e due le spalle = fermi."
+],
+"play_en": [
+"The tail guides the snake with the signals, which pass forward from shoulder to shoulder.",
+"The head of the snake tries to touch the last person of another snake: that snake is eaten.",
+"Each snake eaten is one point. Eaten snakes keep playing.",
+"The snake that eats the most snakes wins.",
+"Walk slowly. A facilitator watches for obstacles. Change the tail every round."
+],
+"play_it": [
+"La coda guida il serpente con i segnali, che passano in avanti da spalla a spalla.",
+"La testa del serpente cerca di toccare l'ultimo di un altro serpente: quel serpente è mangiato.",
+"Ogni serpente mangiato vale un punto. I serpenti mangiati continuano a giocare.",
+"Vince il serpente che ne mangia di più.",
+"Si cammina piano. Un facilitatore controlla gli ostacoli. A ogni giro si cambia la coda."
+],
+"video": null,
+"play": "all",
+"ref": "https://www.games4youthgroups.com/trust-games/Blind-snake.html"
+},
+{
+"id": "tuk-tak",
+"page": null,
+"name": "Tuk-Tak",
+"it": "Tuk-Tak",
+"type": "E",
+"min": 10,
+"stars": 1,
+"people": "10+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [],
+"mat_it": [],
+"setup_en": [
+"Teach the words and their moves before starting:",
+"Butterflies: flap your arms. Mushrooms: crouch down. Trees: stand tall and still.",
+"Flowers: smile at the people around you. Sun: wiggle your fingers.",
+"River: find a partner and say \"Tuk-Tak!\" together."
+],
+"setup_it": [
+"Prima di iniziare si insegnano le parole e i loro movimenti:",
+"Farfalle: si sbattono le braccia. Funghi: ci si accovaccia. Alberi: si sta dritti e fermi.",
+"Fiori: si sorride a chi sta intorno. Sole: si muovono le dita.",
+"Ruscello: si trova un compagno e si dice insieme \"Tuk-Tak!\"."
+],
+"play_en": [
+"Everyone walks freely around the room.",
+"The facilitator calls out one of the words.",
+"Everyone does the matching move straight away.",
+"At every \"River!\" change partner, then keep walking.",
+"Call the words faster and faster."
+],
+"play_it": [
+"Tutti camminano liberi nella stanza.",
+"Il facilitatore dice una delle parole.",
+"Tutti fanno subito il movimento giusto.",
+"A ogni \"Ruscello!\" si cambia compagno, poi si riprende a camminare.",
+"Le parole si dicono sempre più veloci."
+],
+"video": null,
+"play": "all",
+"ref": "https://salto-youth.net/tools/toolbox/tool/tuk-tak.2404"
+},
+{
+"id": "european-salad",
+"page": null,
+"name": "European Salad",
+"it": "Insalata europea",
+"type": "E",
+"min": 15,
+"stars": 2,
+"people": "10+",
+"fmt": "circle",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"Chairs (one fewer than the players)"
+],
+"mat_it": [
+"Sedie (una in meno dei giocatori)"
+],
+"setup_en": [
+"Put the chairs in a circle, one fewer than the players.",
+"Everyone sits down except one person, who stands in the middle."
+],
+"setup_it": [
+"Si mettono le sedie in cerchio, una in meno dei giocatori.",
+"Tutti si siedono tranne una persona, che sta al centro."
+],
+"play_en": [
+"The person in the middle says something true about themselves, for example \"I speak three languages\".",
+"Everyone for whom it is also true gets up and changes chair. You cannot sit back on your own chair.",
+"The person in the middle tries to sit on a free chair.",
+"Whoever is left standing goes to the middle and says a new sentence.",
+"If the game slows down, the person in the middle shouts \"Fruit salad!\": everyone changes chair."
+],
+"play_it": [
+"Chi sta al centro dice una cosa vera su di sé, per esempio \"Parlo tre lingue\".",
+"Chi si riconosce si alza e cambia sedia. Non ci si può risedere sulla propria.",
+"Chi sta al centro cerca di sedersi su una sedia libera.",
+"Chi resta in piedi va al centro e dice una nuova frase.",
+"Se il gioco rallenta, chi sta al centro grida \"Insalata di frutta!\": cambiano sedia tutti."
+],
+"video": null,
+"play": "all",
+"ref": "https://www.salto-youth.net/tools/toolbox/tool/european-salad.488/"
+},
+{
+"id": "clapping-game",
+"page": null,
+"name": "Clapping Game",
+"it": "Segui le mani",
+"type": "E",
+"min": 1,
+"stars": 1,
+"people": "10+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [],
+"mat_it": [],
+"setup_en": [
+"The facilitator stands where everyone can see them.",
+"Explain: \"When my hands cross, clap once.\""
+],
+"setup_it": [
+"Il facilitatore si mette dove tutti lo vedono.",
+"Spiega: \"Quando le mie mani si incrociano, battete le mani una volta.\""
+],
+"play_en": [
+"Move your hands apart and cross them in front of you, slowly at first.",
+"Every time the hands cross, everyone claps once.",
+"Speed up, slow down, and sometimes stop just before the hands cross.",
+"After about a minute, finish with a big round of applause."
+],
+"play_it": [
+"Si allargano le mani e si incrociano davanti al corpo, prima piano.",
+"Ogni volta che le mani si incrociano, tutti battono le mani una volta.",
+"Si accelera, si rallenta, e ogni tanto ci si ferma proprio prima di incrociare.",
+"Dopo circa un minuto si chiude con un grande applauso."
+],
+"video": null,
+"play": "all",
+"ref": "https://www.playmeo.com/activities/ice-breakers-get-to-know-you-games/clapping-game/"
+},
+{
+"id": "super-smile",
+"page": null,
+"name": "Super Smile",
+"it": "Super sorriso",
+"type": "E",
+"min": 5,
+"stars": 1,
+"people": "10+",
+"fmt": "circle",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"A stopwatch (a phone is fine)"
+],
+"mat_it": [
+"Un cronometro (va bene il telefono)"
+],
+"setup_en": [
+"Everyone stands in a circle."
+],
+"setup_it": [
+"Tutti in cerchio."
+],
+"play_en": [
+"Start the stopwatch. The facilitator sends a big smile to someone across the circle, looking them in the eyes.",
+"Whoever gets a smile starts hopping on the spot and sends a smile to someone who is not hopping yet.",
+"Keep going until everyone is hopping.",
+"Stop the time. Play again and try to beat the record."
+],
+"play_it": [
+"Si fa partire il cronometro. Il facilitatore lancia un grande sorriso a qualcuno dall'altra parte, guardandolo negli occhi.",
+"Chi riceve il sorriso inizia a saltellare sul posto e lancia un sorriso a qualcuno che non saltella ancora.",
+"Si va avanti finché tutti saltellano.",
+"Si ferma il tempo. Si rigioca per battere il record."
+],
+"video": "https://www.youtube.com/watch?v=JuYoDXePZxw",
+"play": "all",
+"ref": "https://www.playmeo.com/activities/fun-large-group-games/super-smile/"
+},
+{
+"id": "vowel-orchestra",
+"page": null,
+"name": "Vowel Orchestra",
+"it": "Orchestra di vocali",
+"type": "E",
+"min": 5,
+"stars": 1,
+"people": "15+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [],
+"mat_it": [],
+"setup_en": [
+"Everyone thinks of the first vowel in their first name (Marco = A, Elena = E). Nobody says it yet."
+],
+"setup_it": [
+"Ognuno pensa alla prima vocale del proprio nome (Marco = A, Elena = E). Nessuno la dice ancora."
+],
+"play_en": [
+"Everyone walks around the room singing their vowel out loud: aaaa, eeee...",
+"No words, only the sound.",
+"Find the people singing your same vowel and stay together.",
+"At the end there are at most five groups. You can use them for the next activity."
+],
+"play_it": [
+"Tutti camminano nella stanza cantando forte la propria vocale: aaaa, eeee...",
+"Niente parole, solo il suono.",
+"Si trovano quelli che cantano la stessa vocale e si resta insieme.",
+"Alla fine ci sono al massimo cinque gruppi. Si possono usare per l'attività dopo."
+],
+"video": null,
+"play": "all",
+"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/vowel-orchestra/"
+},
+{
+"id": "your-add",
+"page": null,
+"name": "Your Add",
+"it": "Quanto fa?",
+"type": "E",
+"min": 3,
+"stars": 1,
+"people": "2+ (coppie)",
+"fmt": "pairs",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [],
+"mat_it": [],
+"setup_en": [
+"Everyone finds a partner and stands face to face."
+],
+"setup_it": [
+"Ognuno trova un compagno e ci si mette faccia a faccia."
+],
+"play_en": [
+"One person says \"Set\": both hide their hands behind their back and choose how many fingers to open.",
+"The other says \"Go\": both show their hands.",
+"The first to say the total of all the open fingers wins the round.",
+"Play a few rounds, then change partner."
+],
+"play_it": [
+"Uno dice \"Set\": tutti e due nascondono le mani dietro la schiena e scelgono quante dita aprire.",
+"L'altro dice \"Go\": tutti e due mostrano le mani.",
+"Vince il giro chi dice per primo la somma di tutte le dita aperte.",
+"Si fanno alcuni giri, poi si cambia compagno."
+],
+"video": null,
+"play": "all",
+"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/your-add/"
+},
+{
+"id": "instigator",
+"page": null,
+"name": "Instigator",
+"it": "L'istigatore",
+"type": "E",
+"min": 10,
+"stars": 1,
+"people": "10+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [],
+"mat_it": [],
+"setup_en": [
+"Choose one person to be the rabbit: they step out of the room or close their eyes.",
+"The group secretly chooses another person: the instigator."
+],
+"setup_it": [
+"Si sceglie una persona che fa il coniglio: esce dalla stanza o chiude gli occhi.",
+"Il gruppo sceglie in segreto un'altra persona: l'istigatore."
+],
+"play_en": [
+"Everyone walks around the room copying the instigator's moves.",
+"The instigator changes move every ten seconds or so, trying not to be noticed.",
+"The rabbit comes back and has four guesses to find the instigator.",
+"Then choose a new rabbit and a new instigator."
+],
+"play_it": [
+"Tutti camminano nella stanza e copiano i movimenti dell'istigatore.",
+"L'istigatore cambia movimento ogni dieci secondi circa, senza farsi notare.",
+"Il coniglio torna e ha quattro tentativi per scoprire l'istigatore.",
+"Poi si scelgono un nuovo coniglio e un nuovo istigatore."
+],
+"video": null,
+"play": "all",
+"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/instigator/"
+},
+{
+"id": "about-now",
+"page": null,
+"name": "About Now",
+"it": "Circa un minuto",
+"type": "G",
+"min": 10,
+"stars": 1,
+"people": "10+",
+"fmt": "all",
+"space": "both",
+"wet": false,
+"messy": false,
+"mat_en": [
+"Two lines on the floor (tape, ropes or objects)",
+"A stopwatch (a phone is fine)"
+],
+"mat_it": [
+"Due linee a terra (nastro, corde o oggetti)",
+"Un cronometro (va bene il telefono)"
+],
+"setup_en": [
+"Mark two lines 10 to 20 metres apart.",
+"The group stands behind one line, facing the other. No watches or phones."
+],
+"setup_it": [
+"Si segnano due linee a 10-20 metri di distanza.",
+"Il gruppo sta dietro una linea, rivolto verso l'altra. Niente orologi né telefoni."
+],
+"play_en": [
+"On \"go\", the facilitator starts the stopwatch. Nobody talks.",
+"Each person walks and crosses the far line when they think exactly one minute has passed.",
+"The facilitator notes who got closest to one minute.",
+"Play a few rounds. Between rounds, the group talks about how to do better."
+],
+"play_it": [
+"Al via, il facilitatore fa partire il cronometro. Nessuno parla.",
+"Ognuno cammina e supera la linea lontana quando pensa che sia passato esattamente un minuto.",
+"Il facilitatore nota chi è arrivato più vicino al minuto.",
+"Si fanno alcuni giri. Tra un giro e l'altro il gruppo parla di come migliorare."
+],
+"video": null,
+"play": "all",
+"ref": "https://www.playmeo.com/activities/team-building-problem-solving-activities/about-now/"
+}
 ];
