@@ -1,6 +1,6 @@
-# Energizer Beyond Borders
+# Energizers and Group Building selection
 
-App per telefono con 54 energizer e giochi di group building di Beyond Borders e Geo Vibe Lab, in italiano e inglese.
+App per telefono con energizer e giochi di group building pronti all'uso, in italiano e inglese.
 
 Indirizzo: https://roky-333.github.io/energizer/
 
