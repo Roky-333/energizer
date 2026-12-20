@@ -1,5 +1,5 @@
 // Energizer offline cache. Bump VERSION when the app changes.
-const VERSION = "energizer-v2";
+const VERSION = "energizer-v3";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./data.js"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
