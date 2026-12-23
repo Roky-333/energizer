@@ -44,7 +44,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DGaNTIKvvfx/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "pass": "balloon", "goal": "spot"}
 },
 {
 "id": "rock-paper-bridge",
@@ -91,7 +92,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DFttfatB1Rq/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "bridge", "teams": 2, "equal": true}
 },
 {
 "id": "hands-free-cup",
@@ -134,7 +136,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.tiktok.com/@diy.hacklife2023/video/7357119137082297646",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "equal": true, "pass": "cup"}
 },
 {
 "id": "balloon-train",
@@ -181,7 +184,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.tiktok.com/@bikeadri/video/7319225845644659974",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "equal": true, "goal": "balloons", "run": true}
 },
 {
 "id": "cup-tower",
@@ -228,7 +232,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.tiktok.com/@danielbalba/video/7451443697134161170",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "goal": "tower", "run": true}
 },
 {
 "id": "people-vs-hula-hoop",
@@ -269,7 +274,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.tiktok.com/@thegonzalezfamilyy_/video/7338463387283639598",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "row", "teams": 2, "pass": "hoop"}
 },
 {
 "id": "octopus-race",
@@ -308,7 +314,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.tiktok.com/@chc_panthers/video/7426485260990369066",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "octo", "exact": 4}
 },
 {
 "id": "keep-up-balloon",
@@ -351,7 +358,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/p/DCZ8qEvsfUC/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "goal": "balloon", "run": true}
 },
 {
 "id": "ball-freeze",
@@ -394,7 +402,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/p/DE1X5Ndz_Iw/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "front", "you": "ball"}
 },
 {
 "id": "magnet-leader",
@@ -435,7 +444,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/p/DBY7OwdSt6x/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "split_from": 20, "hands": true, "center": true}
 },
 {
 "id": "infinite-snake",
@@ -474,7 +484,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/p/DBl7-QxOlj1/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "row", "teams": 2, "wave": true}
 },
 {
 "id": "balloon-transfer",
@@ -521,7 +532,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DCoViUaNYRr/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "equal": true, "pass": "cup"}
 },
 {
 "id": "dinamo-zagabria",
@@ -564,7 +576,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.tiktok.com/@coach_sixtyone/video/7363749815504637216",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "you": "ball"}
 },
 {
 "id": "blindfolded-water-relay",
@@ -609,7 +622,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.facebook.com/watch/?v=216896707768973",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "pass": "drop", "blind": true}
 },
 {
 "id": "bottle-relay",
@@ -652,7 +666,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DGpIQYpsoNg/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "face", "teams": 2, "pass": "bottle"}
 },
 {
 "id": "bring-me",
@@ -687,7 +702,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "blob", "teams": 2, "equal": true, "you": true}
 },
 {
 "id": "hey-joe",
@@ -726,7 +742,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "you": true}
 },
 {
 "id": "horse-race",
@@ -765,7 +782,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "you": true, "jump": true}
 },
 {
 "id": "floating-ping-pong",
@@ -808,7 +826,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DHgbhvvsYg9/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "sheet", "teams": 2, "items": 6}
 },
 {
 "id": "hula-ops",
@@ -853,7 +872,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DEbSfWyBsQQ/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "pair", "prop": "hoop"}
 },
 {
 "id": "water-balloon-toss",
@@ -896,7 +916,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DGltR4hxdhk/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "sheet", "teams": 2, "fly": true}
 },
 {
 "id": "blind-photographer",
@@ -937,7 +958,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DD91Pk4ukuU/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "center": true, "blind": true}
 },
 {
 "id": "jump-and-catch",
@@ -974,7 +996,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DAyhmeYiLKm/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "tag", "split_from": 20, "jump": true}
 },
 {
 "id": "hula-hoop-relay",
@@ -1019,7 +1042,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DFflm-AppVs/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "duo"}
 },
 {
 "id": "shake-it-out",
@@ -1064,7 +1088,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DDjIhiGCHrB/",
 "play": "turns",
-"ref": null
+"ref": null,
+"field": {"shape": "stage"}
 },
 {
 "id": "opposite-commands",
@@ -1107,7 +1132,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DFtYT8cyDz7/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "you": true, "chairs": true}
 },
 {
 "id": "group-hug",
@@ -1150,7 +1176,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "ref": "https://thesource4ym.com/hug-fest",
-"play": "elim"
+"play": "elim",
+"field": {"shape": "hug", "jump": true}
 },
 {
 "id": "water-balance",
@@ -1191,7 +1218,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DCy7oOBvvhK/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "lie"}
 },
 {
 "id": "in-n-out",
@@ -1232,7 +1260,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DBB67kCNZTD/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "prop": "mat", "jump": true}
 },
 {
 "id": "hammer-nail",
@@ -1277,7 +1306,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "goal": "log", "run": true}
 },
 {
 "id": "balloon-battle",
@@ -1320,7 +1350,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "free", "item": "balloon", "jump": true}
 },
 {
 "id": "penguin-chair-chase",
@@ -1365,7 +1396,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DCg-gDDI8g-/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "chairs"}
 },
 {
 "id": "tic-tac-toe-relay",
@@ -1414,7 +1446,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DCPIZ0RJDbF/",
 "play": "turns",
-"ref": null
+"ref": null,
+"field": {"shape": "tris", "teams": 2, "equal": true}
 },
 {
 "id": "ball-drop",
@@ -1457,7 +1490,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DCPIZ0RJDbF/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "one", "pass": "ball"}
 },
 {
 "id": "cup-lift",
@@ -1500,7 +1534,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DFlQDXCsuEf/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "pair", "prop": "cup"}
 },
 {
 "id": "flour-pass",
@@ -1547,7 +1582,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DHEPWVpsxZJ/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "teams": 2, "pass": "flour", "goal": "bowl"}
 },
 {
 "id": "eye-contact",
@@ -1586,7 +1622,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DHOFOg6vEwp/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "look": true}
 }
 ,
 {
@@ -1628,7 +1665,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DCWMvoSNXRb/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "isle"}
 },
 {
 "id": "back-drawing",
@@ -1677,7 +1715,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DPL6Fh9jN0c/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "size": [6, 8], "goal": "sheetpaper"}
 },
 {
 "id": "shrinking-islands",
@@ -1724,7 +1763,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DRv7Sl8jbF_/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "free", "floor": "isles"}
 },
 {
 "id": "farthest-bottle",
@@ -1773,7 +1813,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DP2H3GkDnHX/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "chain", "size": [6, 8]}
 },
 {
 "id": "paper-plate-chairs",
@@ -1818,7 +1859,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DQWwGzdDVAP/",
 "play": "elim",
-"ref": null
+"ref": null,
+"field": {"shape": "free", "floor": "plates"}
 },
 {
 "id": "find-my-word",
@@ -1861,7 +1903,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DF_PHO8RBaF/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "pair", "trio": true, "loose": true}
 },
 {
 "id": "rhythm-count",
@@ -1902,7 +1945,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DPuhXocDw3g/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "ring", "pass": "beat"}
 },
 {
 "id": "ball-between-bodies",
@@ -1947,7 +1991,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.instagram.com/reel/DI-R7oYNYxe/",
 "play": "all",
-"ref": null
+"ref": null,
+"field": {"shape": "file", "size": [6, 10], "pass": "ball"}
 },
 {
 "id": "blind-snake",
@@ -1996,7 +2041,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://www.games4youthgroups.com/trust-games/Blind-snake.html"
+"ref": "https://www.games4youthgroups.com/trust-games/Blind-snake.html",
+"field": {"shape": "snake", "size": [5, 8], "blind": true}
 },
 {
 "id": "tuk-tak",
@@ -2041,7 +2087,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://salto-youth.net/tools/toolbox/tool/tuk-tak.2404"
+"ref": "https://salto-youth.net/tools/toolbox/tool/tuk-tak.2404",
+"field": {"shape": "free", "you": true}
 },
 {
 "id": "european-salad",
@@ -2086,7 +2133,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://www.salto-youth.net/tools/toolbox/tool/european-salad.488/"
+"ref": "https://www.salto-youth.net/tools/toolbox/tool/european-salad.488/",
+"field": {"shape": "ring", "center": true, "chairs": true}
 },
 {
 "id": "clapping-game",
@@ -2125,7 +2173,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://www.playmeo.com/activities/ice-breakers-get-to-know-you-games/clapping-game/"
+"ref": "https://www.playmeo.com/activities/ice-breakers-get-to-know-you-games/clapping-game/",
+"field": {"shape": "crowd", "you": true}
 },
 {
 "id": "super-smile",
@@ -2166,7 +2215,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": "https://www.youtube.com/watch?v=JuYoDXePZxw",
 "play": "all",
-"ref": "https://www.playmeo.com/activities/fun-large-group-games/super-smile/"
+"ref": "https://www.playmeo.com/activities/fun-large-group-games/super-smile/",
+"field": {"shape": "ring", "pass": "smile", "jump": true}
 },
 {
 "id": "vowel-orchestra",
@@ -2203,7 +2253,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/vowel-orchestra/"
+"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/vowel-orchestra/",
+"field": {"shape": "vowel"}
 },
 {
 "id": "your-add",
@@ -2240,7 +2291,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/your-add/"
+"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/your-add/",
+"field": {"shape": "pair"}
 },
 {
 "id": "instigator",
@@ -2279,7 +2331,8 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/instigator/"
+"ref": "https://www.playmeo.com/activities/energizer-warm-up-games/instigator/",
+"field": {"shape": "free", "outside": true}
 },
 {
 "id": "about-now",
@@ -2324,6 +2377,7 @@ window.ENERGIZER_DATA=[
 ],
 "video": null,
 "play": "all",
-"ref": "https://www.playmeo.com/activities/team-building-problem-solving-activities/about-now/"
+"ref": "https://www.playmeo.com/activities/team-building-problem-solving-activities/about-now/",
+"field": {"shape": "walk"}
 }
 ];
