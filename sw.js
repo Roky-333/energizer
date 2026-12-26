@@ -1,5 +1,5 @@
 // Energizer offline cache. Bump VERSION when the app changes.
-const VERSION = "energizer-v5";
+const VERSION = "energizer-v6";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./data.js"];
 // cache: "reload" salta la copia del browser, cosi' index.html e data.js sono sempre della stessa versione.
 self.addEventListener("install", e => {
